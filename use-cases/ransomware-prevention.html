@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ransomware Prevention & Cyber Recovery - A healthcare case study">
+    <title>Ransomware Prevention for Healthcare - Triotech IT Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../pages-styles.css">
+</head>
+
+<body class="service-security">
+    <!-- Canvas Background -->
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="nav" id="mainNav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html" style="text-decoration: none;">
+                    <span class="logo-text">TRIOTECH</span>
+                </a>
+                <span class="logo-pulse"></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="../pages/services.html" class="nav-link">Services</a></li>
+                <li><a href="../pages/solutions.html" class="nav-link">Solutions</a></li>
+                <li><a href="../pages/about.html" class="nav-link">About</a></li>
+                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5" />
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                    </svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Use Case Hero -->
+    <section class="use-case-hero">
+        <div class="service-detail-hero-overlay"></div>
+        <div class="use-case-content">
+            <span class="use-case-industry">Healthcare</span>
+            <h1 class="use-case-title">Ransomware Prevention & Cyber Recovery for Regional Hospital Network</h1>
+            <p class="use-case-subtitle">
+                How we implemented a multi-layered security framework and immutable backup strategy to protect critical
+                patient data across 12 hospitals, achieving zero data loss during multiple cyber-attacks.
+            </p>
+        </div>
+    </section>
+
+    <!-- Challenge Section -->
+    <section class="use-case-section">
+        <div class="container">
+            <div class="use-case-grid">
+                <div class="use-case-text">
+                    <span class="section-label">The Challenge</span>
+                    <h3>Critical Data at Risk</h3>
+                    <p>
+                        A regional healthcare provider with 12 hospitals and 200 clinics was facing a surge in targeted
+                        ransomware attempts. Their legacy security systems were unable to detect sophisticated,
+                        modern threats, putting sensitive patient records and life-critical systems at risk of
+                        encryption and theft.
+                    </p>
+                    <p>
+                        Key vulnerabilities included:
+                    </p>
+                    <ul class="solution-benefits">
+                        <li>Aging endpoint protection unable to stop zero-day exploits</li>
+                        <li>Backups that were vulnerable to encryption and deletion by attackers</li>
+                        <li>Over-privileged user access across the medical network</li>
+                        <li>Lack of visibility into "lateral movement" within the internal network</li>
+                        <li>Inefficient incident response plan for large-scale cyber events</li>
+                    </ul>
+                </div>
+                <div class="use-case-visual">
+                    <div
+                        style="padding: 1rem; background: var(--color-bg-card); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: var(--radius-lg); backdrop-filter: blur(20px); overflow: hidden;">
+                        <img src="../assets/images/healthcare_security.png" alt="Healthcare Cybersecurity"
+                            style="width: 100%; border-radius: var(--radius-md); margin-bottom: 2rem; box-shadow: var(--shadow-lg);">
+                        <h4
+                            style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 2rem; color: var(--color-text-primary);">
+                            Security Threat Level</h4>
+                        <div style="display: flex; flex-direction: column; gap: 1rem;">
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <span style="color: var(--color-text-secondary);">Ransomware Exposure</span>
+                                <span style="color: var(--color-accent-tertiary); font-weight: 700;">Critical</span>
+                            </div>
+                            <div
+                                style="width: 100%; height: 8px; background: rgba(255, 255, 255, 0.05); border-radius: 4px; overflow: hidden;">
+                                <div style="width: 95%; height: 100%; background: var(--color-gradient-3);"></div>
+                            </div>
+
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; margin-top: 1rem;">
+                                <span style="color: var(--color-text-secondary);">Lateral Movement Risk</span>
+                                <span style="color: var(--color-accent-tertiary); font-weight: 700;">High</span>
+                            </div>
+                            <div
+                                style="width: 100%; height: 8px; background: rgba(255, 255, 255, 0.05); border-radius: 4px; overflow: hidden;">
+                                <div style="width: 80%; height: 100%; background: var(--color-gradient-3);"></div>
+                            </div>
+
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; margin-top: 1rem;">
+                                <span style="color: var(--color-text-secondary);">Sensitive Data Leakage</span>
+                                <span style="color: var(--color-accent-tertiary); font-weight: 700;">High</span>
+                            </div>
+                            <div
+                                style="width: 100%; height: 8px; background: rgba(255, 255, 255, 0.05); border-radius: 4px; overflow: hidden;">
+                                <div style="width: 75%; height: 100%; background: var(--color-gradient-3);"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="use-case-section"
+        style="background: linear-gradient(180deg, transparent 0%, rgba(245, 158, 11, 0.03) 100%);">
+        <div class="container">
+            <div class="use-case-grid" style="grid-template-columns: 1fr 1fr;">
+                <div class="use-case-visual">
+                    <div
+                        style="padding: 3rem; background: var(--color-bg-card); border: 1px solid rgba(245, 158, 11, 0.3); border-radius: var(--radius-lg); backdrop-filter: blur(20px);">
+                        <h4
+                            style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 24px; color: var(--color-text-primary);">
+                            Cyber Resiliency Mesh</h4>
+                        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                            <div
+                                style="padding: 1.5rem; background: rgba(245, 158, 11, 0.05); border-left: 3px solid var(--color-accent-tertiary); border-radius: 0.5rem;">
+                                <div
+                                    style="font-weight: 700; color: var(--color-accent-tertiary); margin-bottom: 0.5rem;">
+                                    Immutable Storage</div>
+                                <div style="color: var(--color-text-secondary); font-size: 0.9rem;">WORM-compliant
+                                    backups that can't be deleted</div>
+                            </div>
+                            <div
+                                style="padding: 1.5rem; background: rgba(245, 158, 11, 0.05); border-left: 3px solid var(--color-accent-tertiary); border-radius: 0.5rem;">
+                                <div
+                                    style="font-weight: 700; color: var(--color-accent-tertiary); margin-bottom: 0.5rem;">
+                                    XDR Unified Defense</div>
+                                <div style="color: var(--color-text-secondary); font-size: 0.9rem;">Automated isolation
+                                    of infected hosts</div>
+                            </div>
+                            <div
+                                style="padding: 1.5rem; background: rgba(245, 158, 11, 0.05); border-left: 3px solid var(--color-accent-tertiary); border-radius: 0.5rem;">
+                                <div
+                                    style="font-weight: 700; color: var(--color-accent-tertiary); margin-bottom: 0.5rem;">
+                                    Air-Gapped Vault</div>
+                                <div style="color: var(--color-text-secondary); font-size: 0.9rem;">Off-site, offline
+                                    copies of critical system states</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="use-case-text">
+                    <span class="section-label">Our Solution</span>
+                    <h3>Defense-in-Depth Cyber Resiliency</h3>
+                    <p>
+                        Triotech implemented a comprehensive "Cyber Recovery Vault" strategy. We combined modern
+                        preventative security
+                        with guaranteed recovery capabilities, ensuring that even in the event of a breach, patient care
+                        systems would remain operational.
+                    </p>
+                    <ul class="solution-benefits">
+                        <li>Deployment of Extended Detection and Response (XDR) across all hospital endpoints</li>
+                        <li>Implementation of Zero-Trust Network Access (ZTNA) for medical staff and vendors</li>
+                        <li>Setup of an immutable, air-gapped backup vault for patient records (EHR)</li>
+                        <li>Automated security orchestration (SOAR) to block suspicious IP traffic in real-time</li>
+                        <li>Quarterly, automated cyber-recovery drills to guarantee restore times</li>
+                        <li>Continuous vulnerability management and automated patch deployment</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section class="use-case-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Technologies Used</span>
+                <h2 class="section-title">The Resiliency Stack</h2>
+            </div>
+            <div class="technologies-list">
+                <div class="technology-tag">CrowdStrike Falcon XDR</div>
+                <div class="technology-tag">Zscaler Private Access</div>
+                <div class="technology-tag">Rubrik Immutable Backups</div>
+                <div class="technology-tag">Splunk SOAR</div>
+                <div class="technology-tag">Microsoft Sentinel</div>
+                <div class="technology-tag">Veeam Cyber Vault</div>
+                <div class="technology-tag">Palo Alto Next-Gen Firewalls</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="use-case-section"
+        style="background: linear-gradient(180deg, rgba(245, 158, 11, 0.03) 0%, transparent 100%);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Business Impact</span>
+                <h2 class="section-title">Measurable Results</h2>
+                <p class="section-subtitle">Absolute protection for life-critical healthcare data</p>
+            </div>
+            <div class="impact-metrics">
+                <div class="impact-metric">
+                    <div class="impact-metric-value">0</div>
+                    <div class="impact-metric-label">Data Lost to Ransomware</div>
+                </div>
+                <div class="impact-metric">
+                    <div class="impact-metric-value">100%</div>
+                    <div class="impact-metric-label">HIPAA Compliance Achievement</div>
+                </div>
+                <div class="impact-metric">
+                    <div class="impact-metric-value">15 Mins</div>
+                    <div class="impact-metric-label">Max Ransomware Detection Time</div>
+                </div>
+                <div class="impact-metric">
+                    <div class="impact-metric-value">Zero</div>
+                    <div class="impact-metric-label">Emergency Payouts Required</div>
+                </div>
+            </div>
+
+            <div class="use-case-grid" style="margin-top: 4rem;">
+                <div class="use-case-text">
+                    <h3>Key Achievements</h3>
+                    <ul class="solution-benefits">
+                        <li>Blocked 12 major ransomware attempts within the first year of deployment</li>
+                        <li>Achieved 100% encryption prevention across 15,000 global endpoints</li>
+                        <li>Reduced cyber-insurance premiums by 30% due to enhanced security posture</li>
+                        <li>Consolidated 15 legacy security tools into a single, unified SOC dashboard</li>
+                        <li>Guaranteed recovery of core EHR systems in under 4 hours</li>
+                        <li>Empowered clinical staff with secure, seamless remote access to patient data</li>
+                    </ul>
+                </div>
+                <div class="use-case-text">
+                    <h3>Client Testimonial</h3>
+                    <p
+                        style="font-style: italic; color: var(--color-text-secondary); padding: 2rem; background: rgba(255, 255, 255, 0.02); border-left: 3px solid var(--color-accent-tertiary); border-radius: 0.5rem;">
+                        "In healthcare, data protection isn't just about business—it's about patient lives.
+                        Triotech's multi-layered approach has given us the confidence that our critical
+                        systems are protected. We've weathered multiple attacks with zero impact
+                        on our medical operations. They are truly our guardians in the digital space."
+                    </p>
+                    <p style="margin-top: 1rem;">
+                        <strong>— Chief Information Officer</strong><br>
+                        <span style="color: var(--color-text-tertiary);">Regional University Health System</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Is Your Data Truly Protected?</h2>
+                <p class="cta-description">Let's build a cyber-resiliency strategy that withstands modern threats</p>
+                <a href="../index.html#contact" class="btn btn-primary">
+                    <span>Consult a Security Architect</span>
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo"><span class="logo-text">TRIOTECH</span></div>
+                    <p class="footer-description">Transforming businesses through innovative IT solutions and digital
+                        excellence.</p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="../services/infrastructure.html">IT Infrastructure</a></li>
+                        <li><a href="../services/cloud.html">Cloud Solutions</a></li>
+                        <li><a href="../services/cybersecurity.html">Cybersecurity</a></li>
+                        <li><a href="../services/software-development.html">Software Development</a></li>
+                        <li><a href="../services/ai-automation.html">AI & Automation</a></li>
+                        <li><a href="../services/networking.html">Enterprise Networking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="../solutions/digital-transformation.html">Digital Transformation</a></li>
+                        <li><a href="../solutions/cloud-migration.html">Cloud Migration</a></li>
+                        <li><a href="../solutions/zero-trust.html">Zero Trust Security</a></li>
+                        <li><a href="../solutions/ai-automation.html">AI Automation</a></li>
+                        <li><a href="../solutions/data-analytics.html">Data Analytics</a></li>
+                        <li><a href="../solutions/hybrid-workforce.html">Hybrid Workforce</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="../pages/about.html">About Us</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
+                        <li><a href="../pages/solutions.html">Global Solutions</a></li>
+                        <li><a href="../pages/careers.html">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Triotech IT Solutions. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../main.js"></script>
+</body>
+
+</html>

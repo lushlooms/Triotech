@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="About Triotech IT Solutions - Our mission, values, and the team driving digital excellence for enterprises worldwide.">
+    <title>About Us - Triotech IT Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../pages-styles.css">
+</head>
+
+<body class="page-about">
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+
+    <nav class="nav" id="mainNav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html" style="text-decoration: none;">
+                    <span class="logo-text">TRIOTECH</span>
+                </a>
+                <span class="logo-pulse"></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="solutions.html" class="nav-link">Solutions</a></li>
+                <li><a href="about.html" class="nav-link active">About</a></li>
+                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5" />
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                    </svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <span class="page-label">Our Story</span>
+                <h1 class="page-title">Engineering the Future of Enterprise Technology</h1>
+                <p class="page-subtitle">
+                    We are more than an IT provider. We are your strategic partner in digital evolution,
+                    dedicated to solving complex challenges with elegant, enterprise-grade solutions.
+                </p>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+        </div>
+    </header>
+
+    <section class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <span class="section-label">Vision & Mission</span>
+                    <h2 class="section-title">Innovating with Purpose</h2>
+                    <p>
+                        Triotech IT Solutions was founded with a singular vision: to bridge the gap between
+                        emerging technologies and enterprise requirements. In a landscape that shifts by the
+                        hour, we provide the stability of expert engineering and the agility of modern innovation.
+                    </p>
+                    <p>
+                        Our mission is to empower organizations to achieve their highest potential through
+                        transformative technology. We believe that digital excellence is not just about
+                        implementing software, but about creating systems that drive sustainable growth
+                        and operational resilience.
+                    </p>
+                    <div class="stats-row" style="margin-top: 3rem;">
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="500">0</div>
+                            <div class="stat-label">Global Projects</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="150">0</div>
+                            <div class="stat-label">Expert Engineers</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="15">0</div>
+                            <div class="stat-label">Global Offices</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="experience-badge">
+                        <span class="years">20+</span>
+                        <span class="text">Years of Excellence</span>
+                    </div>
+                    <div class="visual-container"
+                        style="border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--color-border); box-shadow: var(--shadow-xl);">
+                        <img src="../assets/images/about_office.png" alt="Triotech Innovation Center"
+                            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="values-section" style="background: rgba(var(--color-accent-primary-rgb), 0.02);">
+        <div class="container">
+            <div class="section-header" style="text-align: center;">
+                <span class="section-label">Our Philosophy</span>
+                <h2 class="section-title">The Core Values That Drive Us</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">Uncompromising Integrity</h3>
+                    <p class="feature-card-description">
+                        We build trust through transparency and ethical practices. Our clients' security and interests
+                        are the foundation of every decision we make.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">Relentless Innovation</h3>
+                    <p class="feature-card-description">
+                        We don't just follow trends; we anticipate them. Our R&D teams constantly explore
+                        emerging tech to give our clients a competitive edge.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 7a4 4 0 100-8 4 4 0 000 8z" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">Customer Obsession</h3>
+                    <p class="feature-card-description">
+                        Your success is our metric of performance. We immerse ourselves in your challenges
+                        to deliver solutions that truly matter.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="team-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Leadership</span>
+                <h2 class="section-title">The Minds Behind the Vision</h2>
+            </div>
+            <div class="services-showcase-grid">
+                <div class="service-showcase-card">
+                    <div class="team-member-visual"
+                        style="height: 300px; background: var(--color-bg-tertiary); margin-bottom: 2rem; border-radius: var(--radius-sm); border: 1px solid var(--color-border);">
+                    </div>
+                    <h3 class="service-showcase-title">Marcus Thorne</h3>
+                    <p class="page-label" style="font-size: 0.75rem; margin-bottom: 1rem;">Chief Executive Officer</p>
+                    <p class="service-showcase-description">
+                        Over 25 years of experience in enterprise digital transformation and global IT strategy.
+                    </p>
+                </div>
+                <div class="service-showcase-card">
+                    <div class="team-member-visual"
+                        style="height: 300px; background: var(--color-bg-tertiary); margin-bottom: 2rem; border-radius: var(--radius-sm); border: 1px solid var(--color-border);">
+                    </div>
+                    <h3 class="service-showcase-title">Elena Rodriguez</h3>
+                    <p class="page-label" style="font-size: 0.75rem; margin-bottom: 1rem;">Chief Technology Officer</p>
+                    <p class="service-showcase-description">
+                        Former lead architect at multi-national tech firms, specializing in AI and distributed systems.
+                    </p>
+                </div>
+                <div class="service-showcase-card">
+                    <div class="team-member-visual"
+                        style="height: 300px; background: var(--color-bg-tertiary); margin-bottom: 2rem; border-radius: var(--radius-sm); border: 1px solid var(--color-border);">
+                    </div>
+                    <h3 class="service-showcase-title">David Chen</h3>
+                    <p class="page-label" style="font-size: 0.75rem; margin-bottom: 1rem;">Head of Cybersecurity</p>
+                    <p class="service-showcase-description">
+                        Industry-recognized expert in zero-trust architectures and enterprise risk management.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Want to Join Our Journey?</h2>
+                <p class="cta-description">We're always looking for talented individuals who share our passion for
+                    excellence.</p>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="../index.html#contact" class="btn btn-primary">
+                        <span>Work With Us</span>
+                    </a>
+                    <a href="#" class="btn btn-secondary"
+                        style="border: 1px solid var(--color-border); padding: 0.8rem 2rem; border-radius: 0.5rem; text-decoration: none; color: var(--color-text-primary);">
+                        <span>View Careers</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo"><span class="logo-text">TRIOTECH</span></div>
+                    <p class="footer-description">Transforming businesses through innovative IT solutions and digital
+                        excellence.</p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="../services/infrastructure.html">IT Infrastructure</a></li>
+                        <li><a href="../services/cloud.html">Cloud Solutions</a></li>
+                        <li><a href="../services/cybersecurity.html">Cybersecurity</a></li>
+                        <li><a href="../services/software-development.html">Software Development</a></li>
+                        <li><a href="../services/ai-automation.html">AI & Automation</a></li>
+                        <li><a href="../services/networking.html">Enterprise Networking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="../solutions/digital-transformation.html">Digital Transformation</a></li>
+                        <li><a href="../solutions/cloud-migration.html">Cloud Migration</a></li>
+                        <li><a href="../solutions/zero-trust.html">Zero Trust Security</a></li>
+                        <li><a href="../solutions/ai-automation.html">AI Automation</a></li>
+                        <li><a href="../solutions/data-analytics.html">Data Analytics</a></li>
+                        <li><a href="../solutions/hybrid-workforce.html">Hybrid Workforce</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html#about">About Us</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
+                        <li><a href="solutions.html">Global Solutions</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Triotech IT Solutions. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../main.js"></script>
+</body>
+
+</html>

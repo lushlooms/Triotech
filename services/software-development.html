@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Software Development & Digital Platforms - Engineering digital excellence for enterprises">
+    <title>Software Development & Digital Platforms - Triotech IT Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../pages-styles.css">
+</head>
+
+<body class="service-software">
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+
+    <nav class="nav" id="mainNav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html" style="text-decoration: none;">
+                    <span class="logo-text">TRIOTECH</span>
+                </a>
+                <span class="logo-pulse"></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="../pages/services.html" class="nav-link active">Services</a></li>
+                <li><a href="../pages/solutions.html" class="nav-link">Solutions</a></li>
+                <li><a href="../pages/about.html" class="nav-link">About</a></li>
+                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5" />
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                    </svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="service-detail-hero">
+        <div class="service-detail-hero-overlay"></div>
+        <div class="service-detail-content">
+            <span class="page-label">Software Development & Digital Platforms</span>
+            <h1 class="service-detail-title">Engineering Digital Excellence.</h1>
+            <p class="service-detail-description">
+                We build enterprise-grade software solutions that modernize operations, enhance customer experience, and
+                integrate seamlessly with existing systems. Every platform is designed for performance, scalability, and
+                long-term business value.
+            </p>
+            <div class="service-detail-stats">
+                <div class="service-detail-stat">
+                    <div class="service-detail-stat-number">500+</div>
+                    <div class="service-detail-stat-label">Applications Delivered</div>
+                </div>
+                <div class="service-detail-stat">
+                    <div class="service-detail-stat-number">5x</div>
+                    <div class="service-detail-stat-label">Faster Time to Market</div>
+                </div>
+                <div class="service-detail-stat">
+                    <div class="service-detail-stat-number">99.9%</div>
+                    <div class="service-detail-stat-label">Application Uptime</div>
+                </div>
+                <div class="service-detail-stat">
+                    <div class="service-detail-stat-number">100%</div>
+                    <div class="service-detail-stat-label">Client Satisfaction</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Capabilities</span>
+                <h2 class="section-title">Enterprise Software Solutions</h2>
+                <p class="section-subtitle">Custom development for modern business needs</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polyline points="16 18 22 12 16 6" />
+                            <polyline points="8 6 2 12 8 18" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">Custom Enterprise Applications</h3>
+                    <p class="feature-card-description">
+                        Tailored software solutions designed for your unique business processes. From ERP systems to
+                        custom workflows, we build applications that drive efficiency and competitive advantage.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="2" y="3" width="20" height="14" rx="2" />
+                            <line x1="8" y1="21" x2="16" y2="21" />
+                            <line x1="12" y1="17" x2="12" y2="21" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">Digital Transformation Platforms</h3>
+                    <p class="feature-card-description">
+                        Modern web and mobile platforms that transform customer experience and business operations.
+                        Cloud-native, scalable, and designed for continuous innovation.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="3" />
+                            <path
+                                d="M12 1v6m0 6v6M5.64 5.64l4.24 4.24m4.24 4.24l4.24 4.24M1 12h6m6 0h6M5.64 18.36l4.24-4.24m4.24-4.24l4.24-4.24" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">API & System Integration</h3>
+                    <p class="feature-card-description">
+                        Seamlessly connect disparate systems with robust API development and integration services.
+                        Enable data flow, automate processes, and create unified digital ecosystems.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                            <polyline points="2 17 12 22 22 17" />
+                            <polyline points="2 12 12 17 22 12" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">Microservices Architecture</h3>
+                    <p class="feature-card-description">
+                        Build scalable, resilient applications with modern microservices architecture. Enable
+                        independent
+                        deployment, faster updates, and improved fault isolation.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path
+                                d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">Legacy System Modernization</h3>
+                    <p class="feature-card-description">
+                        Transform outdated systems into modern applications without disrupting operations. Phased
+                        migration
+                        strategies that preserve business logic while adding new capabilities.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path
+                                d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">DevOps & CI/CD</h3>
+                    <p class="feature-card-description">
+                        Accelerate delivery with automated pipelines, continuous integration, and deployment automation.
+                        Reduce errors, improve quality, and ship features faster.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section"
+        style="background: linear-gradient(180deg, transparent 0%, rgba(124, 58, 237, 0.05) 100%);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Technology Stack</span>
+                <h2 class="section-title">Modern Development Technologies</h2>
+            </div>
+            <div class="technologies-list" style="justify-content: center;">
+                <div class="technology-tag">React & Angular</div>
+                <div class="technology-tag">Node.js & .NET</div>
+                <div class="technology-tag">Python & Java</div>
+                <div class="technology-tag">Docker & Kubernetes</div>
+                <div class="technology-tag">AWS & Azure</div>
+                <div class="technology-tag">PostgreSQL & MongoDB</div>
+                <div class="technology-tag">GraphQL & REST APIs</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Related Solutions</span>
+                <h2 class="section-title">Digital Platform Solutions</h2>
+            </div>
+            <div class="services-grid" style="grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem;">
+                <div class="service-card" data-tilt>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                            <polyline points="2 17 12 22 22 17" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Digital Transformation</h3>
+                    <p class="service-description">
+                        Modernize your business with cutting-edge digital platforms.
+                    </p>
+                    <a href="../solutions/digital-transformation.html"
+                        style="display: inline-flex; align-items: center; gap: 0.5rem; color: var(--color-accent-primary); text-decoration: none; font-weight: 600; margin-top: 1rem;">
+                        <span>View Use Cases</span>
+                        <svg style="width: 20px; height: 20px;" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                    <div class="service-glow"></div>
+                </div>
+
+                <div class="service-card" data-tilt>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polyline points="16 18 22 12 16 6" />
+                            <polyline points="8 6 2 12 8 18" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Legacy Modernization</h3>
+                    <p class="service-description">
+                        Transform legacy systems into modern, cloud-native applications.
+                    </p>
+                    <a href="../use-cases/legacy-modernization.html"
+                        style="display: inline-flex; align-items: center; gap: 0.5rem; color: var(--color-accent-primary); text-decoration: none; font-weight: 600; margin-top: 1rem;">
+                        <span>View Use Cases</span>
+                        <svg style="width: 20px; height: 20px;" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                    <div class="service-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Build Your Digital Future?</h2>
+                <p class="cta-description">Let's discuss how custom software can transform your business</p>
+                <a href="../index.html#contact" class="btn btn-primary">
+                    <span>Talk to an Expert</span>
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo"><span class="logo-text">TRIOTECH</span></div>
+                    <p class="footer-description">Transforming businesses through innovative IT solutions and digital
+                        excellence.</p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="infrastructure.html">IT Infrastructure</a></li>
+                        <li><a href="cloud.html">Cloud Solutions</a></li>
+                        <li><a href="cybersecurity.html">Cybersecurity</a></li>
+                        <li><a href="software-development.html">Software Development</a></li>
+                        <li><a href="ai-automation.html">AI & Automation</a></li>
+                        <li><a href="networking.html">Enterprise Networking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="../solutions/digital-transformation.html">Digital Transformation</a></li>
+                        <li><a href="../solutions/cloud-migration.html">Cloud Migration</a></li>
+                        <li><a href="../solutions/zero-trust.html">Zero Trust Security</a></li>
+                        <li><a href="../solutions/ai-automation.html">AI Automation</a></li>
+                        <li><a href="../solutions/data-analytics.html">Data Analytics</a></li>
+                        <li><a href="../solutions/hybrid-workforce.html">Hybrid Workforce</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="../pages/about.html">About Us</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
+                        <li><a href="../pages/solutions.html">Global Solutions</a></li>
+                        <li><a href="../pages/careers.html">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Triotech IT Solutions. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../main.js"></script>
+</body>
+
+</html>

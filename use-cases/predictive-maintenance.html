@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI-Driven Predictive Maintenance Systems - A manufacturing case study">
+    <title>Predictive Maintenance Systems - Triotech IT Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../pages-styles.css">
+</head>
+
+<body class="service-ai">
+    <!-- Canvas Background -->
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="nav" id="mainNav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html" style="text-decoration: none;">
+                    <span class="logo-text">TRIOTECH</span>
+                </a>
+                <span class="logo-pulse"></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="../pages/services.html" class="nav-link">Services</a></li>
+                <li><a href="../pages/solutions.html" class="nav-link">Solutions</a></li>
+                <li><a href="../pages/about.html" class="nav-link">About</a></li>
+                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5" />
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                    </svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Use Case Hero -->
+    <section class="use-case-hero">
+        <div class="service-detail-hero-overlay"></div>
+        <div class="use-case-content">
+            <span class="use-case-industry">Manufacturing</span>
+            <h1 class="use-case-title">AI-Driven Predictive Maintenance for Heavy Industry</h1>
+            <p class="use-case-subtitle">
+                How we applied advanced machine learning to industrial IoT data to reduce unplanned equipment downtime
+                by 70%,
+                saving a global manufacturer over $5M annually.
+            </p>
+        </div>
+    </section>
+
+    <!-- Challenge Section -->
+    <section class="use-case-section">
+        <div class="container">
+            <div class="use-case-grid">
+                <div class="use-case-text">
+                    <span class="section-label">The Challenge</span>
+                    <h3>Costly Unplanned Downtime</h3>
+                    <p>
+                        A major industrial manufacturing firm was losing millions of dollars each year due to sudden
+                        machinery failures
+                        on their primary production lines. Their existing maintenance strategy was purely
+                        reactive—equipment was only
+                        fixed after it broke down—resulting in massive production delays and expensive emergency
+                        repairs.
+                    </p>
+                    <p>
+                        Key operational pain points included:
+                    </p>
+                    <ul class="solution-benefits">
+                        <li>High costs of emergency spare parts and rushed logistics</li>
+                        <li>Production targets missed by an average of 15% due to outages</li>
+                        <li>Over-maintenance of healthy machines based on fixed schedules</li>
+                        <li>Increased safety risks during unexpected equipment failures</li>
+                        <li>Inability to pinpoint root causes of recurring mechanical issues</li>
+                    </ul>
+                </div>
+                <div class="use-case-visual">
+                    <div
+                        style="padding: 1rem; background: var(--color-bg-card); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: var(--radius-lg); backdrop-filter: blur(20px); overflow: hidden;">
+                        <img src="../assets/images/maintenance_ai.png" alt="Predictive Maintenance"
+                            style="width: 100%; border-radius: var(--radius-md); margin-bottom: 2rem; box-shadow: var(--shadow-lg);">
+                        <h4
+                            style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 2rem; color: var(--color-text-primary);">
+                            Maintenance Costs (Before)</h4>
+                        <div style="display: flex; flex-direction: column; gap: 1rem;">
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <span style="color: var(--color-text-secondary);">Reactive Repairs</span>
+                                <span style="color: var(--color-service-ai); font-weight: 700;">65%</span>
+                            </div>
+                            <div
+                                style="width: 100%; height: 8px; background: rgba(255, 255, 255, 0.05); border-radius: 4px; overflow: hidden;">
+                                <div style="width: 65%; height: 100%; background: var(--color-gradient-2);"></div>
+                            </div>
+
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; margin-top: 1rem;">
+                                <span style="color: var(--color-text-secondary);">Unplanned Downtime</span>
+                                <span style="color: var(--color-service-ai); font-weight: 700;">High</span>
+                            </div>
+                            <div
+                                style="width: 100%; height: 8px; background: rgba(255, 255, 255, 0.05); border-radius: 4px; overflow: hidden;">
+                                <div style="width: 85%; height: 100%; background: var(--color-gradient-2);"></div>
+                            </div>
+
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; margin-top: 1rem;">
+                                <span style="color: var(--color-text-secondary);">Asset Lifecycle Loss</span>
+                                <span style="color: var(--color-service-ai); font-weight: 700;">30%</span>
+                            </div>
+                            <div
+                                style="width: 100%; height: 8px; background: rgba(255, 255, 255, 0.05); border-radius: 4px; overflow: hidden;">
+                                <div style="width: 30%; height: 100%; background: var(--color-gradient-2);"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="use-case-section"
+        style="background: linear-gradient(180deg, transparent 0%, rgba(16, 185, 129, 0.03) 100%);">
+        <div class="container">
+            <div class="use-case-grid" style="grid-template-columns: 1fr 1fr;">
+                <div class="use-case-visual">
+                    <div
+                        style="padding: 3rem; background: var(--color-bg-card); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: var(--radius-lg); backdrop-filter: blur(20px);">
+                        <h4
+                            style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 2rem; color: var(--color-text-primary);">
+                            Monitoring Architecture</h4>
+                        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                            <div
+                                style="padding: 1.5rem; background: rgba(16, 185, 129, 0.05); border-left: 3px solid var(--color-service-ai); border-radius: 0.5rem;">
+                                <div style="font-weight: 700; color: var(--color-service-ai); margin-bottom: 0.5rem;">
+                                    IIoT Sensor Fabric</div>
+                                <div style="color: var(--color-text-secondary); font-size: 0.9rem;">Real-time vibration,
+                                    heat, & acoustics data</div>
+                            </div>
+                            <div
+                                style="padding: 1.5rem; background: rgba(16, 185, 129, 0.05); border-left: 3px solid var(--color-service-ai); border-radius: 0.5rem;">
+                                <div style="font-weight: 700; color: var(--color-service-ai); margin-bottom: 0.5rem;">
+                                    Anomaly Detection</div>
+                                <div style="color: var(--color-text-secondary); font-size: 0.9rem;">Deep Learning to
+                                    identify weird patterns</div>
+                            </div>
+                            <div
+                                style="padding: 1.5rem; background: rgba(16, 185, 129, 0.05); border-left: 3px solid var(--color-service-ai); border-radius: 0.5rem;">
+                                <div style="font-weight: 700; color: var(--color-service-ai); margin-bottom: 0.5rem;">
+                                    Remaining Useful Life</div>
+                                <div style="color: var(--color-text-secondary); font-size: 0.9rem;">Predictive models
+                                    for time-to-failure</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="use-case-text">
+                    <span class="section-label">Our Solution</span>
+                    <h3>End-to-End Predictive Maintenance</h3>
+                    <p>
+                        Triotech deployed a sophisticated Industrial IoT (IIoT) ecosystem powered by advanced Machine
+                        Learning.
+                        By analyzing terabytes of telemetry data from factory floor equipment, we shifted the
+                        organization
+                        from a reactive status to a proactive, data-driven maintenance culture.
+                    </p>
+                    <ul class="solution-benefits">
+                        <li>Deployment of high-frequency sensors to monitor thermal and vibrational signatures</li>
+                        <li>Edge computing nodes for real-time data processing and immediate anomaly alerts</li>
+                        <li>Custom Deep Learning models (LSTMs) trained on historical failure data</li>
+                        <li>Integration with existing SAP/CMMS for automated work order generation</li>
+                        <li>Digital twin visualization for real-time equipment status monitoring</li>
+                        <li>Automated root-cause analysis reporting modules</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section class="use-case-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Technologies Used</span>
+                <h2 class="section-title">The Industrial Intelligence Stack</h2>
+            </div>
+            <div class="technologies-list">
+                <div class="technology-tag">Python & PyTorch</div>
+                <div class="technology-tag">Azure IoT Hub</div>
+                <div class="technology-tag">NVIDIA Jetson Edge Devices</div>
+                <div class="technology-tag">Apache Spark</div>
+                <div class="technology-tag">Prophet (Time Series)</div>
+                <div class="technology-tag">Grafana Visualizations</div>
+                <div class="technology-tag">InfluxDB (Time Series Database)</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="use-case-section"
+        style="background: linear-gradient(180deg, rgba(16, 185, 129, 0.03) 0%, transparent 100%);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Business Impact</span>
+                <h2 class="section-title">Measurable Results</h2>
+                <p class="section-subtitle">Stunning efficiency gains and accuracy improvements across the enterprise
+                </p>
+            </div>
+            <div class="impact-metrics">
+                <div class="impact-metric">
+                    <div class="impact-metric-value">70%</div>
+                    <div class="impact-metric-label">Reduction in Unplanned Downtime</div>
+                </div>
+                <div class="impact-metric">
+                    <div class="impact-metric-value">$5M+</div>
+                    <div class="impact-metric-label">Annual Operational Savings</div>
+                </div>
+                <div class="impact-metric">
+                    <div class="impact-metric-value">25%</div>
+                    <div class="impact-metric-label">Increase in Asset Lifespan</div>
+                </div>
+                <div class="impact-metric">
+                    <div class="impact-metric-value">15%</div>
+                    <div class="impact-metric-label">Energy Efficiency Gain</div>
+                </div>
+            </div>
+
+            <div class="use-case-grid" style="margin-top: 4rem;">
+                <div class="use-case-text">
+                    <h3>Key Achievements</h3>
+                    <ul class="solution-benefits">
+                        <li>Identified over 150 potential failures before they impacted production</li>
+                        <li>Reduced mean time to repair (MTTR) by 40% through automated diagnostics</li>
+                        <li>Optimized spare parts inventory, reducing holding costs by 20%</li>
+                        <li>Implemented 24/7 autonomous monitoring for critical thermal power systems</li>
+                        <li>Improved overall equipment effectiveness (OEE) by 12 points</li>
+                        <li>Zero workplace safety incidents related to machinery failure since launch</li>
+                    </ul>
+                </div>
+                <div class="use-case-text">
+                    <h3>Client Testimonial</h3>
+                    <p
+                        style="font-style: italic; color: var(--color-text-secondary); padding: 2rem; background: rgba(255, 255, 255, 0.02); border-left: 3px solid var(--color-service-ai); border-radius: 0.5rem;">
+                        "Before Triotech, we were always one broken part away from a production disaster.
+                        Now, we fix our machines before they even know they're broken. The ROI was clear
+                        within the first six months, but the peace of mind for our operations team is priceless."
+                    </p>
+                    <p style="margin-top: 1rem;">
+                        <strong>— Vice President of Operations</strong><br>
+                        <span style="color: var(--color-text-tertiary);">Multi-National Industrial Manufacturing</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready for Proactive Operations?</h2>
+                <p class="cta-description">Let's discuss how predictive maintenance can protect your industrial assets
+                </p>
+                <a href="../index.html#contact" class="btn btn-primary">
+                    <span>Talk to an IIoT Expert</span>
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo"><span class="logo-text">TRIOTECH</span></div>
+                    <p class="footer-description">Transforming businesses through innovative IT solutions and digital
+                        excellence.</p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="../services/infrastructure.html">IT Infrastructure</a></li>
+                        <li><a href="../services/cloud.html">Cloud Solutions</a></li>
+                        <li><a href="../services/cybersecurity.html">Cybersecurity</a></li>
+                        <li><a href="../services/software-development.html">Software Development</a></li>
+                        <li><a href="../services/ai-automation.html">AI & Automation</a></li>
+                        <li><a href="../services/networking.html">Enterprise Networking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="../solutions/digital-transformation.html">Digital Transformation</a></li>
+                        <li><a href="../solutions/cloud-migration.html">Cloud Migration</a></li>
+                        <li><a href="../solutions/zero-trust.html">Zero Trust Security</a></li>
+                        <li><a href="../solutions/ai-automation.html">AI Automation</a></li>
+                        <li><a href="../solutions/data-analytics.html">Data Analytics</a></li>
+                        <li><a href="../solutions/hybrid-workforce.html">Hybrid Workforce</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="../pages/about.html">About Us</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
+                        <li><a href="../pages/solutions.html">Global Solutions</a></li>
+                        <li><a href="../pages/careers.html">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Triotech IT Solutions. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cloud & Data Solutions - Scalable cloud migration and data management services">
+    <title>Cloud & Data Solutions - Triotech IT Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../pages-styles.css">
+</head>
+
+<body class="service-cloud">
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+
+    <nav class="nav" id="mainNav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html" style="text-decoration: none;">
+                    <span class="logo-text">TRIOTECH</span>
+                </a>
+                <span class="logo-pulse"></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="../pages/services.html" class="nav-link active">Services</a></li>
+                <li><a href="../pages/solutions.html" class="nav-link">Solutions</a></li>
+                <li><a href="../pages/about.html" class="nav-link">About</a></li>
+                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5" />
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                    </svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Service Detail Hero -->
+    <section class="service-detail-hero">
+        <div class="service-detail-hero-overlay"></div>
+        <div class="service-detail-content">
+            <span class="page-label">Cloud & Data Solutions</span>
+            <h1 class="service-detail-title">Scalable Cloud Infrastructure & Data Management</h1>
+            <p class="service-detail-description">
+                Transform your business with cloud-native architectures and intelligent data solutions.
+                We help organizations migrate, optimize, and innovate in multi-cloud environments while unlocking the
+                power of their data.
+            </p>
+            <div class="service-detail-stats">
+                <div class="service-detail-stat">
+                    <div class="service-detail-stat-number">40%</div>
+                    <div class="service-detail-stat-label">Average Cost Reduction</div>
+                </div>
+                <div class="service-detail-stat">
+                    <div class="service-detail-stat-number">3x</div>
+                    <div class="service-detail-stat-label">Faster Deployment</div>
+                </div>
+                <div class="service-detail-stat">
+                    <div class="service-detail-stat-number">99.99%</div>
+                    <div class="service-detail-stat-label">Uptime SLA</div>
+                </div>
+                <div class="service-detail-stat">
+                    <div class="service-detail-stat-number">500+</div>
+                    <div class="service-detail-stat-label">Successful Migrations</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Overview -->
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Capabilities</span>
+                <h2 class="section-title">Comprehensive Cloud & Data Services</h2>
+                <p class="section-subtitle">End-to-end solutions for cloud transformation and data-driven innovation</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-10 5 5 0 00-9.78-2A4 4 0 003 15z" />
+                            <polyline points="16 16 12 12 8 16" />
+                            <line x1="12" y1="12" x2="12" y2="21" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">Cloud Migration Strategy</h3>
+                    <p class="feature-card-description">
+                        Comprehensive assessment and planning for seamless cloud migration. We analyze your
+                        infrastructure,
+                        applications, and data to create a customized migration roadmap with minimal disruption.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10" />
+                            <circle cx="12" cy="12" r="6" />
+                            <circle cx="12" cy="12" r="2" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">Multi-Cloud Management</h3>
+                    <p class="feature-card-description">
+                        Optimize workloads across AWS, Azure, Google Cloud, and private clouds. We implement unified
+                        management, governance, and cost optimization across your entire cloud ecosystem.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path
+                                d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                            <line x1="12" y1="22.08" x2="12" y2="12" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">Data Warehouse Modernization</h3>
+                    <p class="feature-card-description">
+                        Transform legacy data warehouses into modern, cloud-native analytics platforms.
+                        Enable real-time insights with scalable, cost-effective data infrastructure.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">Real-Time Analytics</h3>
+                    <p class="feature-card-description">
+                        Build streaming data pipelines and real-time analytics platforms. Process and analyze
+                        data as it arrives to enable instant decision-making and operational intelligence.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="3" y="3" width="7" height="7" />
+                            <rect x="14" y="3" width="7" height="7" />
+                            <rect x="14" y="14" width="7" height="7" />
+                            <rect x="3" y="14" width="7" height="7" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">Business Intelligence</h3>
+                    <p class="feature-card-description">
+                        Create interactive dashboards and reports that transform raw data into actionable insights.
+                        Empower stakeholders with self-service analytics and data visualization tools.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2v20M2 12h20" />
+                            <path
+                                d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">Cloud Cost Optimization</h3>
+                    <p class="feature-card-description">
+                        Continuous monitoring and optimization of cloud spending. Implement FinOps best practices,
+                        right-sizing, and automated cost controls to maximize ROI.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cloud Platforms -->
+    <section class="features-section"
+        style="background: linear-gradient(180deg, transparent 0%, rgba(124, 58, 237, 0.05) 100%);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Cloud Platforms</span>
+                <h2 class="section-title">Multi-Cloud Expertise</h2>
+            </div>
+            <div class="technologies-list" style="justify-content: center;">
+                <div class="technology-tag">Amazon Web Services (AWS)</div>
+                <div class="technology-tag">Microsoft Azure</div>
+                <div class="technology-tag">Google Cloud Platform</div>
+                <div class="technology-tag">Oracle Cloud</div>
+                <div class="technology-tag">IBM Cloud</div>
+                <div class="technology-tag">Private Cloud</div>
+                <div class="technology-tag">Hybrid Cloud</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Data Technologies -->
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Data Technologies</span>
+                <h2 class="section-title">Modern Data Stack</h2>
+            </div>
+            <div class="technologies-list" style="justify-content: center;">
+                <div class="technology-tag">Snowflake</div>
+                <div class="technology-tag">Databricks</div>
+                <div class="technology-tag">Apache Spark</div>
+                <div class="technology-tag">Kafka</div>
+                <div class="technology-tag">Airflow</div>
+                <div class="technology-tag">dbt</div>
+                <div class="technology-tag">Tableau</div>
+                <div class="technology-tag">Power BI</div>
+                <div class="technology-tag">Looker</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Migration Approach -->
+    <section class="features-section"
+        style="background: linear-gradient(180deg, rgba(0, 212, 255, 0.03) 0%, transparent 100%);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Approach</span>
+                <h2 class="section-title">Proven Migration Methodology</h2>
+            </div>
+            <div class="features-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+                <div class="feature-card">
+                    <div
+                        style="font-family: var(--font-display); font-size: 3rem; font-weight: 800; background: var(--color-gradient-2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 1rem;">
+                        01</div>
+                    <h3 class="feature-card-title">Assess</h3>
+                    <p class="feature-card-description">
+                        Comprehensive infrastructure and application assessment to identify migration candidates and
+                        dependencies.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div
+                        style="font-family: var(--font-display); font-size: 3rem; font-weight: 800; background: var(--color-gradient-2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 1rem;">
+                        02</div>
+                    <h3 class="feature-card-title">Plan</h3>
+                    <p class="feature-card-description">
+                        Develop detailed migration roadmap with timelines, resource allocation, and risk mitigation
+                        strategies.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div
+                        style="font-family: var(--font-display); font-size: 3rem; font-weight: 800; background: var(--color-gradient-2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 1rem;">
+                        03</div>
+                    <h3 class="feature-card-title">Migrate</h3>
+                    <p class="feature-card-description">
+                        Execute migration using proven tools and methodologies with minimal downtime and business
+                        disruption.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div
+                        style="font-family: var(--font-display); font-size: 3rem; font-weight: 800; background: var(--color-gradient-2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 1rem;">
+                        04</div>
+                    <h3 class="feature-card-title">Optimize</h3>
+                    <p class="feature-card-description">
+                        Continuous optimization of performance, costs, and security post-migration for maximum value.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Solutions -->
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Related Solutions</span>
+                <h2 class="section-title">Explore Cloud Solutions</h2>
+            </div>
+            <div class="services-grid" style="grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem;">
+                <div class="service-card" data-tilt>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-10 5 5 0 00-9.78-2A4 4 0 003 15z" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Scalable Cloud Migration</h3>
+                    <p class="service-description">
+                        Comprehensive cloud migration strategies for seamless transformation.
+                    </p>
+                    <a href="../solutions/cloud-migration.html"
+                        style="display: inline-flex; align-items: center; gap: 0.5rem; color: var(--color-accent-primary); text-decoration: none; font-weight: 600; margin-top: 1rem;">
+                        <span>View Use Cases</span>
+                        <svg style="width: 20px; height: 20px;" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                    <div class="service-glow"></div>
+                </div>
+
+                <div class="service-card" data-tilt>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="3" y="3" width="7" height="7" />
+                            <rect x="14" y="3" width="7" height="7" />
+                            <rect x="14" y="14" width="7" height="7" />
+                            <rect x="3" y="14" width="7" height="7" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Enterprise Data Analytics</h3>
+                    <p class="service-description">
+                        Transform data into actionable insights with modern analytics platforms.
+                    </p>
+                    <a href="../solutions/data-analytics.html"
+                        style="display: inline-flex; align-items: center; gap: 0.5rem; color: var(--color-accent-primary); text-decoration: none; font-weight: 600; margin-top: 1rem;">
+                        <span>View Use Cases</span>
+                        <svg style="width: 20px; height: 20px;" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                    <div class="service-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Transform with Cloud?</h2>
+                <p class="cta-description">Let's discuss how cloud solutions can accelerate your digital transformation
+                </p>
+                <a href="../index.html#contact" class="btn btn-primary">
+                    <span>Get Started</span>
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo"><span class="logo-text">TRIOTECH</span></div>
+                    <p class="footer-description">Transforming businesses through innovative IT solutions and digital
+                        excellence.</p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="infrastructure.html">IT Infrastructure</a></li>
+                        <li><a href="cloud.html">Cloud Solutions</a></li>
+                        <li><a href="cybersecurity.html">Cybersecurity</a></li>
+                        <li><a href="software-development.html">Software Development</a></li>
+                        <li><a href="ai-automation.html">AI & Automation</a></li>
+                        <li><a href="networking.html">Enterprise Networking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="../solutions/digital-transformation.html">Digital Transformation</a></li>
+                        <li><a href="../solutions/cloud-migration.html">Cloud Migration</a></li>
+                        <li><a href="../solutions/zero-trust.html">Zero Trust Security</a></li>
+                        <li><a href="../solutions/ai-automation.html">AI Automation</a></li>
+                        <li><a href="../solutions/data-analytics.html">Data Analytics</a></li>
+                        <li><a href="../solutions/hybrid-workforce.html">Hybrid Workforce</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="../pages/about.html">About Us</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
+                        <li><a href="../pages/solutions.html">Global Solutions</a></li>
+                        <li><a href="../pages/careers.html">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Triotech IT Solutions. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../main.js"></script>
+</body>
+
+</html>

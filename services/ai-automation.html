@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="AI & Automation Services - Intelligence that drives business forward through advanced AI and process automation.">
+    <title>AI & Automation - Triotech IT Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../pages-styles.css">
+</head>
+
+<body class="service-ai">
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+
+    <nav class="nav" id="mainNav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html" style="text-decoration: none;">
+                    <span class="logo-text">TRIOTECH</span>
+                </a>
+                <span class="logo-pulse"></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="../pages/services.html" class="nav-link active">Services</a></li>
+                <li><a href="../pages/solutions.html" class="nav-link">Solutions</a></li>
+                <li><a href="../pages/about.html" class="nav-link">About</a></li>
+                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5" />
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                    </svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="service-detail-hero">
+        <div class="service-detail-hero-overlay"></div>
+        <div class="service-detail-content">
+            <span class="page-label">AI & Automation</span>
+            <h1 class="service-detail-title">Intelligence That Drives Business Forward.</h1>
+            <p class="service-detail-description">
+                We apply artificial intelligence and automation to streamline processes, unlock insights, and improve
+                decision-making.
+                Our AI solutions transform data into intelligence—driving efficiency, accuracy, and competitive
+                advantage.
+            </p>
+            <div class="service-detail-stats">
+                <div class="service-detail-stat">
+                    <div class="service-detail-stat-number">80%</div>
+                    <div class="service-detail-stat-label">Reduction in Manual Tasks</div>
+                </div>
+                <div class="service-detail-stat">
+                    <div class="service-detail-stat-number">99%</div>
+                    <div class="service-detail-stat-label">Process Accuracy</div>
+                </div>
+                <div class="service-detail-stat">
+                    <div class="service-detail-stat-number">5x</div>
+                    <div class="service-detail-stat-label">Faster Decision Making</div>
+                </div>
+                <div class="service-detail-stat">
+                    <div class="service-detail-stat-number">24/7</div>
+                    <div class="service-detail-stat-label">Automated Operations</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Capabilities</span>
+                <h2 class="section-title">Intelligent Automation Solutions</h2>
+                <p class="section-subtitle">Harnessing the power of AI to transform enterprise operations</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">Intelligent Business Automation</h3>
+                    <p class="feature-card-description">
+                        Go beyond simple scripts. We implement AI-powered workflows that learn and adapt,
+                        automating complex decision-making processes across your entire organization.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21.21 15.89A10 10 0 1 1 8 2.83" />
+                            <path d="M22 12A10 10 0 0 0 12 2v10z" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">AI-Driven Analytics & Insights</h3>
+                    <p class="feature-card-description">
+                        Turn raw data into strategic assets. Our AI models identify patterns, predict trends,
+                        and provide actionable recommendations that drive business growth.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                            <line x1="8" y1="21" x2="16" y2="21" />
+                            <line x1="12" y1="17" x2="12" y2="21" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">Predictive Operations & Monitoring</h3>
+                    <p class="feature-card-description">
+                        Stay ahead of issues with AI that predicts failures before they happen.
+                        We implement proactive monitoring systems that optimize resource allocation and minimize
+                        downtime.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">Natural Language Processing</h3>
+                    <p class="feature-card-description">
+                        Extract value from unstructured text data. From intelligent document processing
+                        to advanced sentiment analysis and automated reporting systems.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="3" />
+                            <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+                            <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+                            <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+                            <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">Computer Vision Solutions</h3>
+                    <p class="feature-card-description">
+                        Automate visual inspection and data extraction. Our CV models handle everything
+                        from quality control in manufacturing to secure identification systems.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">Robotic Process Automation</h3>
+                    <p class="feature-card-description">
+                        Eliminate repetitive tasks with intelligent bots. We combine RPA with AI
+                        to handle semi-structured data and complex business rules at scale.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section"
+        style="background: linear-gradient(180deg, transparent 0%, rgba(16, 185, 129, 0.05) 100%);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Technologies</span>
+                <h2 class="section-title">The Enterprise AI Stack</h2>
+            </div>
+            <div class="technologies-list" style="justify-content: center;">
+                <div class="technology-tag">Python & PyTorch</div>
+                <div class="technology-tag">TensorFlow</div>
+                <div class="technology-tag">Azure AI Services</div>
+                <div class="technology-tag">AWS SageMaker</div>
+                <div class="technology-tag">UiPath RPA</div>
+                <div class="technology-tag">Automation Anywhere</div>
+                <div class="technology-tag">LangChain & LLMs</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Related Solutions</span>
+                <h2 class="section-title">AI & Automation in Action</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-tilt>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Predictive Maintenance Systems</h3>
+                    <p class="service-description">
+                        AI-driven equipment monitoring that predicts failures and optimizes maintenance schedules.
+                    </p>
+                    <a href="../solutions/predictive-maintenance.html"
+                        style="display: inline-flex; align-items: center; gap: 0.5rem; color: var(--color-accent-primary); text-decoration: none; font-weight: 600; margin-top: 1rem;">
+                        <span>Explore Solution</span>
+                        <svg style="width: 20px; height: 20px;" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="service-card" data-tilt>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Business Process Automation</h3>
+                    <p class="service-description">
+                        End-to-end automation of financial and operational workflows using AI and RPA.
+                    </p>
+                    <a href="../solutions/business-automation.html"
+                        style="display: inline-flex; align-items: center; gap: 0.5rem; color: var(--color-accent-primary); text-decoration: none; font-weight: 600; margin-top: 1rem;">
+                        <span>Explore Solution</span>
+                        <svg style="width: 20px; height: 20px;" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Automate Your Success?</h2>
+                <p class="cta-description">Let's discuss how AI can transform your business processes and
+                    decision-making.</p>
+                <a href="../index.html#contact" class="btn btn-primary">
+                    <span>Talk to an AI Expert</span>
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo"><span class="logo-text">TRIOTECH</span></div>
+                    <p class="footer-description">Transforming businesses through innovative IT solutions and digital
+                        excellence.</p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="infrastructure.html">IT Infrastructure</a></li>
+                        <li><a href="cloud.html">Cloud Solutions</a></li>
+                        <li><a href="cybersecurity.html">Cybersecurity</a></li>
+                        <li><a href="software-development.html">Software Development</a></li>
+                        <li><a href="ai-automation.html">AI & Automation</a></li>
+                        <li><a href="networking.html">Enterprise Networking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="../solutions/digital-transformation.html">Digital Transformation</a></li>
+                        <li><a href="../solutions/cloud-migration.html">Cloud Migration</a></li>
+                        <li><a href="../solutions/zero-trust.html">Zero Trust Security</a></li>
+                        <li><a href="../solutions/ai-automation.html">AI Automation</a></li>
+                        <li><a href="../solutions/data-analytics.html">Data Analytics</a></li>
+                        <li><a href="../solutions/hybrid-workforce.html">Hybrid Workforce</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="../pages/about.html">About Us</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
+                        <li><a href="../pages/solutions.html">Global Solutions</a></li>
+                        <li><a href="../pages/careers.html">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Triotech IT Solutions. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../main.js"></script>
+</body>
+
+</html>

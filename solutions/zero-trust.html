@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zero-Trust Security for Financial Services - A comprehensive case study">
+    <title>Zero-Trust Security for Financial Services - Triotech IT Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../pages-styles.css">
+</head>
+
+<body class="service-security">
+    <!-- Canvas Background -->
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="nav" id="mainNav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html" style="text-decoration: none;">
+                    <span class="logo-text">TRIOTECH</span>
+                </a>
+                <span class="logo-pulse"></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="../pages/services.html" class="nav-link">Services</a></li>
+                <li><a href="../pages/solutions.html" class="nav-link active">Solutions</a></li>
+                <li><a href="../pages/about.html" class="nav-link">About</a></li>
+                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5" />
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                    </svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Use Case Hero -->
+    <section class="use-case-hero">
+        <div class="service-detail-hero-overlay"></div>
+        <div class="use-case-content">
+            <span class="use-case-industry">Financial Services</span>
+            <h1 class="use-case-title">Zero-Trust Security Architecture for Global Banking Institution</h1>
+            <p class="use-case-subtitle">
+                How we helped a leading financial institution implement a comprehensive zero-trust security framework,
+                reducing security incidents by 95% while enabling secure digital transformation.
+            </p>
+        </div>
+    </section>
+
+    <!-- Challenge Section -->
+    <section class="use-case-section">
+        <div class="container">
+            <div class="use-case-grid">
+                <div class="use-case-text">
+                    <span class="section-label">The Challenge</span>
+                    <h3>Complex Security Landscape</h3>
+                    <p>
+                        A multinational banking institution with over 50,000 employees across 40 countries faced
+                        increasing
+                        cybersecurity threats and regulatory compliance challenges. Their traditional perimeter-based
+                        security
+                        model was no longer sufficient to protect against sophisticated attacks.
+                    </p>
+                    <p>
+                        Key challenges included:
+                    </p>
+                    <ul class="solution-benefits">
+                        <li>Legacy systems with outdated security protocols</li>
+                        <li>Increasing insider threat risks</li>
+                        <li>Complex multi-cloud environment</li>
+                        <li>Stringent regulatory compliance requirements</li>
+                        <li>Need for secure remote access for global workforce</li>
+                    </ul>
+                </div>
+                <div class="use-case-visual">
+                    <div
+                        style="padding: 3rem; background: var(--color-bg-card); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: var(--radius-lg); backdrop-filter: blur(20px);">
+                        <h4
+                            style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 2rem; color: var(--color-text-primary);">
+                            Security Incidents (Before)</h4>
+                        <div style="display: flex; flex-direction: column; gap: 1rem;">
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <span style="color: var(--color-text-secondary);">Unauthorized Access</span>
+                                <span style="color: var(--color-accent-tertiary); font-weight: 700;">High</span>
+                            </div>
+                            <div
+                                style="width: 100%; height: 8px; background: rgba(255, 255, 255, 0.05); border-radius: 4px; overflow: hidden;">
+                                <div style="width: 85%; height: 100%; background: var(--color-gradient-3);"></div>
+                            </div>
+
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; margin-top: 1rem;">
+                                <span style="color: var(--color-text-secondary);">Data Breaches</span>
+                                <span style="color: var(--color-accent-tertiary); font-weight: 700;">Medium</span>
+                            </div>
+                            <div
+                                style="width: 100%; height: 8px; background: rgba(255, 255, 255, 0.05); border-radius: 4px; overflow: hidden;">
+                                <div style="width: 60%; height: 100%; background: var(--color-gradient-3);"></div>
+                            </div>
+
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; margin-top: 1rem;">
+                                <span style="color: var(--color-text-secondary);">Compliance Violations</span>
+                                <span style="color: var(--color-accent-tertiary); font-weight: 700;">Medium</span>
+                            </div>
+                            <div
+                                style="width: 100%; height: 8px; background: rgba(255, 255, 255, 0.05); border-radius: 4px; overflow: hidden;">
+                                <div style="width: 55%; height: 100%; background: var(--color-gradient-3);"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="use-case-section"
+        style="background: linear-gradient(180deg, transparent 0%, rgba(0, 212, 255, 0.03) 100%);">
+        <div class="container">
+            <div class="use-case-grid" style="grid-template-columns: 1fr 1fr;">
+                <div class="use-case-visual">
+                    <div
+                        style="padding: 3rem; background: var(--color-bg-card); border: 1px solid rgba(0, 212, 255, 0.3); border-radius: var(--radius-lg); backdrop-filter: blur(20px);">
+                        <h4
+                            style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 2rem; color: var(--color-text-primary);">
+                            Zero-Trust Framework</h4>
+                        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                            <div
+                                style="padding: 1.5rem; background: rgba(0, 212, 255, 0.05); border-left: 3px solid var(--color-accent-primary); border-radius: 0.5rem;">
+                                <div
+                                    style="font-weight: 700; color: var(--color-accent-primary); margin-bottom: 0.5rem;">
+                                    Identity Verification</div>
+                                <div style="color: var(--color-text-secondary); font-size: 0.9rem;">Multi-factor
+                                    authentication & continuous verification</div>
+                            </div>
+                            <div
+                                style="padding: 1.5rem; background: rgba(0, 212, 255, 0.05); border-left: 3px solid var(--color-accent-primary); border-radius: 0.5rem;">
+                                <div
+                                    style="font-weight: 700; color: var(--color-accent-primary); margin-bottom: 0.5rem;">
+                                    Micro-Segmentation</div>
+                                <div style="color: var(--color-text-secondary); font-size: 0.9rem;">Network isolation &
+                                    access control</div>
+                            </div>
+                            <div
+                                style="padding: 1.5rem; background: rgba(0, 212, 255, 0.05); border-left: 3px solid var(--color-accent-primary); border-radius: 0.5rem;">
+                                <div
+                                    style="font-weight: 700; color: var(--color-accent-primary); margin-bottom: 0.5rem;">
+                                    Continuous Monitoring</div>
+                                <div style="color: var(--color-text-secondary); font-size: 0.9rem;">Real-time threat
+                                    detection & response</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="use-case-text">
+                    <span class="section-label">Our Solution</span>
+                    <h3>Comprehensive Zero-Trust Implementation</h3>
+                    <p>
+                        We designed and implemented a comprehensive zero-trust security architecture that fundamentally
+                        transformed the bank's security posture. The solution included:
+                    </p>
+                    <ul class="solution-benefits">
+                        <li>Identity and access management (IAM) overhaul with multi-factor authentication</li>
+                        <li>Network micro-segmentation across all environments</li>
+                        <li>Continuous authentication and authorization protocols</li>
+                        <li>Advanced threat detection and automated response systems</li>
+                        <li>Secure access service edge (SASE) implementation</li>
+                        <li>Comprehensive security policy automation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section class="use-case-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Technologies Used</span>
+                <h2 class="section-title">Enterprise-Grade Security Stack</h2>
+            </div>
+            <div class="technologies-list">
+                <div class="technology-tag">Zero-Trust Network Access (ZTNA)</div>
+                <div class="technology-tag">Identity & Access Management</div>
+                <div class="technology-tag">SIEM & Security Analytics</div>
+                <div class="technology-tag">Micro-Segmentation</div>
+                <div class="technology-tag">Cloud Security Posture Management</div>
+                <div class="technology-tag">Endpoint Detection & Response</div>
+                <div class="technology-tag">Security Orchestration & Automation</div>
+                <div class="technology-tag">Data Loss Prevention</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="use-case-section"
+        style="background: linear-gradient(180deg, rgba(124, 58, 237, 0.03) 0%, transparent 100%);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Business Impact</span>
+                <h2 class="section-title">Measurable Results</h2>
+                <p class="section-subtitle">Transformative security improvements with quantifiable business benefits</p>
+            </div>
+            <div class="impact-metrics">
+                <div class="impact-metric">
+                    <div class="impact-metric-value">95%</div>
+                    <div class="impact-metric-label">Reduction in Security Incidents</div>
+                </div>
+                <div class="impact-metric">
+                    <div class="impact-metric-value">100%</div>
+                    <div class="impact-metric-label">Compliance Achievement</div>
+                </div>
+                <div class="impact-metric">
+                    <div class="impact-metric-value">60%</div>
+                    <div class="impact-metric-label">Faster Threat Response</div>
+                </div>
+                <div class="impact-metric">
+                    <div class="impact-metric-value">$12M</div>
+                    <div class="impact-metric-label">Annual Cost Savings</div>
+                </div>
+            </div>
+
+            <div class="use-case-grid" style="margin-top: 4rem;">
+                <div class="use-case-text">
+                    <h3>Key Achievements</h3>
+                    <ul class="solution-benefits">
+                        <li>Eliminated unauthorized access attempts through continuous verification</li>
+                        <li>Achieved 100% compliance with PCI-DSS, SOC 2, and regional banking regulations</li>
+                        <li>Reduced mean time to detect (MTTD) threats from hours to minutes</li>
+                        <li>Enabled secure remote access for 50,000+ employees globally</li>
+                        <li>Protected customer data across multi-cloud environments</li>
+                        <li>Automated 80% of security policy enforcement</li>
+                    </ul>
+                </div>
+                <div class="use-case-text">
+                    <h3>Client Testimonial</h3>
+                    <p
+                        style="font-style: italic; color: var(--color-text-secondary); padding: 2rem; background: rgba(255, 255, 255, 0.02); border-left: 3px solid var(--color-accent-primary); border-radius: 0.5rem;">
+                        "Triotech's zero-trust implementation has fundamentally transformed our security posture.
+                        We've not only achieved complete regulatory compliance but have also significantly reduced our
+                        risk exposure while enabling our digital transformation initiatives. The results have exceeded
+                        our expectations."
+                    </p>
+                    <p style="margin-top: 1rem;">
+                        <strong>— Chief Information Security Officer</strong><br>
+                        <span style="color: var(--color-text-tertiary);">Global Banking Institution</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Enhance Your Security?</h2>
+                <p class="cta-description">Let's discuss how zero-trust architecture can protect your organization</p>
+                <a href="../index.html#contact" class="btn btn-primary">
+                    <span>Schedule Consultation</span>
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo"><span class="logo-text">TRIOTECH</span></div>
+                    <p class="footer-description">Transforming businesses through innovative IT solutions and digital
+                        excellence.</p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="../services/infrastructure.html">IT Infrastructure</a></li>
+                        <li><a href="../services/cloud.html">Cloud Solutions</a></li>
+                        <li><a href="../services/cybersecurity.html">Cybersecurity</a></li>
+                        <li><a href="../services/software-development.html">Software Development</a></li>
+                        <li><a href="../services/ai-automation.html">AI & Automation</a></li>
+                        <li><a href="../services/networking.html">Enterprise Networking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="digital-transformation.html">Digital Transformation</a></li>
+                        <li><a href="cloud-migration.html">Cloud Migration</a></li>
+                        <li><a href="zero-trust.html">Zero Trust Security</a></li>
+                        <li><a href="ai-automation.html">AI Automation</a></li>
+                        <li><a href="data-analytics.html">Data Analytics</a></li>
+                        <li><a href="hybrid-workforce.html">Hybrid Workforce</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="../pages/about.html">About Us</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
+                        <li><a href="../pages/solutions.html">Global Solutions</a></li>
+                        <li><a href="../pages/careers.html">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Triotech IT Solutions. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../main.js"></script>
+</body>
+
+</html>

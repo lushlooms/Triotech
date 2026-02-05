@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Next-Gen ERP Modernization - A retail & logistics case study">
+    <title>ERP Modernization - Triotech IT Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../pages-styles.css">
+</head>
+
+<body class="service-software">
+    <!-- Canvas Background -->
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="nav" id="mainNav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html" style="text-decoration: none;">
+                    <span class="logo-text">TRIOTECH</span>
+                </a>
+                <span class="logo-pulse"></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="../pages/services.html" class="nav-link">Services</a></li>
+                <li><a href="../pages/solutions.html" class="nav-link">Solutions</a></li>
+                <li><a href="../pages/about.html" class="nav-link">About</a></li>
+                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5" />
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                    </svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Use Case Hero -->
+    <section class="use-case-hero">
+        <div class="service-detail-hero-overlay"></div>
+        <div class="use-case-content">
+            <span class="use-case-industry">Retail & Logistics</span>
+            <h1 class="use-case-title">Enterprise ERP Modernization for Global Omni-channel Retailer</h1>
+            <p class="use-case-subtitle">
+                How we transformed a fragmented legacy ERP system into a cloud-native, unified commerce platform,
+                achieving real-time global inventory visibility and 50% faster transaction speeds.
+            </p>
+        </div>
+    </section>
+
+    <!-- Challenge Section -->
+    <section class="use-case-section">
+        <div class="container">
+            <div class="use-case-grid">
+                <div class="use-case-text">
+                    <span class="section-label">The Challenge</span>
+                    <h3>Siloed Data & Sluggish Performance</h3>
+                    <p>
+                        A global retail giant with 1,500 locations was suffering from an aging monolithic ERP system
+                        that
+                        couldn't keep up with the demands of modern e-commerce. Data was trapped in regional silos,
+                        making it impossible to offer "buy-online-pickup-in-store" (BOPIS) services effectively.
+                    </p>
+                    <p>
+                        Key technical debts included:
+                    </p>
+                    <ul class="solution-benefits">
+                        <li>Legacy database architecture unable to handle peak holiday traffic spikes</li>
+                        <li>Fragmented inventory data across 25 different regional servers</li>
+                        <li>High operational costs for manual data reconciliation between store and web</li>
+                        <li>Slow checkout processes leading to increased cart abandonment</li>
+                        <li>Lack of mobile-first capabilities for warehouse and floor staff</li>
+                    </ul>
+                </div>
+                <div class="use-case-visual">
+                    <div
+                        style="padding: 3rem; background: var(--color-bg-card); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: var(--radius-lg); backdrop-filter: blur(20px);">
+                        <h4
+                            style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 2rem; color: var(--color-text-primary);">
+                            System Latency (Before)</h4>
+                        <div style="display: flex; flex-direction: column; gap: 1rem;">
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <span style="color: var(--color-text-secondary);">Inventory Sync</span>
+                                <span style="color: var(--color-service-software); font-weight: 700;">24-48 hrs</span>
+                            </div>
+                            <div
+                                style="width: 100%; height: 8px; background: rgba(255, 255, 255, 0.05); border-radius: 4px; overflow: hidden;">
+                                <div style="width: 95%; height: 100%; background: var(--color-gradient-4);"></div>
+                            </div>
+
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; margin-top: 1rem;">
+                                <span style="color: var(--color-text-secondary);">Transaction Bottleneck</span>
+                                <span style="color: var(--color-service-software); font-weight: 700;">Critical</span>
+                            </div>
+                            <div
+                                style="width: 100%; height: 8px; background: rgba(255, 255, 255, 0.05); border-radius: 4px; overflow: hidden;">
+                                <div style="width: 85%; height: 100%; background: var(--color-gradient-4);"></div>
+                            </div>
+
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; margin-top: 1rem;">
+                                <span style="color: var(--color-text-secondary);">Data Error Frequency</span>
+                                <span style="color: var(--color-service-software); font-weight: 700;">18%</span>
+                            </div>
+                            <div
+                                style="width: 100%; height: 8px; background: rgba(255, 255, 255, 0.05); border-radius: 4px; overflow: hidden;">
+                                <div style="width: 18%; height: 100%; background: var(--color-gradient-4);"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="use-case-section"
+        style="background: linear-gradient(180deg, transparent 0%, rgba(244, 63, 94, 0.03) 100%);">
+        <div class="container">
+            <div class="use-case-grid" style="grid-template-columns: 1fr 1fr;">
+                <div class="use-case-visual">
+                    <div
+                        style="padding: 3rem; background: var(--color-bg-card); border: 1px solid rgba(244, 63, 94, 0.3); border-radius: var(--radius-lg); backdrop-filter: blur(20px);">
+                        <h4
+                            style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 2rem; color: var(--color-text-primary);">
+                            Next-Gen Architecture</h4>
+                        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                            <div
+                                style="padding: 1.5rem; background: rgba(244, 63, 94, 0.05); border-left: 3px solid var(--color-service-software); border-radius: 0.5rem;">
+                                <div
+                                    style="font-weight: 700; color: var(--color-service-software); margin-bottom: 0.5rem;">
+                                    Microservices Mesh</div>
+                                <div style="color: var(--color-text-secondary); font-size: 0.9rem;">Decoupled modules
+                                    for orders, billing, & supply</div>
+                            </div>
+                            <div
+                                style="padding: 1.5rem; background: rgba(244, 63, 94, 0.05); border-left: 3px solid var(--color-service-software); border-radius: 0.5rem;">
+                                <div
+                                    style="font-weight: 700; color: var(--color-service-software); margin-bottom: 0.5rem;">
+                                    Headless Commerce API</div>
+                                <div style="color: var(--color-text-secondary); font-size: 0.9rem;">Universal access for
+                                    web, mobile, & retail POS</div>
+                            </div>
+                            <div
+                                style="padding: 1.5rem; background: rgba(244, 63, 94, 0.05); border-left: 3px solid var(--color-service-software); border-radius: 0.5rem;">
+                                <div
+                                    style="font-weight: 700; color: var(--color-service-software); margin-bottom: 0.5rem;">
+                                    Event-Driven Backend</div>
+                                <div style="color: var(--color-text-secondary); font-size: 0.9rem;">Real-time inventory
+                                    sync across global hubs</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="use-case-text">
+                    <span class="section-label">Our Solution</span>
+                    <h3>Unified Cloud ERP Transformation</h3>
+                    <p>
+                        Triotech led the core re-architecture of the retailer's digital brain. We replaced the monolith
+                        with a
+                        highly scalable, event-driven microservices platform on Azure, enabling a "Single Source of
+                        Truth"
+                        for global operations.
+                    </p>
+                    <ul class="solution-benefits">
+                        <li>Migration from legacy database to high-performance, globally distributed NoSQL database</li>
+                        <li>Development of a mobile-first warehouse management module for real-time tracking</li>
+                        <li>Implementation of an AI-driven demand forecasting engine to optimize stock levels</li>
+                        <li>Deployment of a headless commerce API that serves web, mobile app, and in-store kiosks</li>
+                        <li>Automated integration with 200+ global shipping and logistics partners</li>
+                        <li>Setup of real-time operational health dashboards for HQ leadership</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section class="use-case-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Technologies Used</span>
+                <h2 class="section-title">The Digital Core Stack</h2>
+            </div>
+            <div class="technologies-list">
+                <div class="technology-tag">Azure Cosmos DB</div>
+                <div class="technology-tag">Java Spring Boot</div>
+                <div class="technology-tag">Apache Kafka</div>
+                <div class="technology-tag">React / React Native</div>
+                <div class="technology-tag">Kubernetes (AKS)</div>
+                <div class="technology-tag">Redis Caching</div>
+                <div class="technology-tag">Datadog APM</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="use-case-section"
+        style="background: linear-gradient(180deg, rgba(244, 63, 94, 0.03) 0%, transparent 100%);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Business Impact</span>
+                <h2 class="section-title">Measurable Results</h2>
+                <p class="section-subtitle">Real-time speed and global scale for modern commerce</p>
+            </div>
+            <div class="impact-metrics">
+                <div class="impact-metric">
+                    <div class="impact-metric-value">50%</div>
+                    <div class="impact-metric-label">Faster Checkout Transactions</div>
+                </div>
+                <div class="impact-metric">
+                    <div class="impact-metric-value">Real-time</div>
+                    <div class="impact-metric-label">Global Inventory Visibility</div>
+                </div>
+                <div class="impact-metric">
+                    <div class="impact-metric-value">35%</div>
+                    <div class="impact-metric-label">Increase in Conversion Rate</div>
+                </div>
+                <div class="impact-metric">
+                    <div class="impact-metric-value">Zero</div>
+                    <div class="impact-metric-label">Stock-out Discrepancies</div>
+                </div>
+            </div>
+
+            <div class="use-case-grid" style="margin-top: 4rem;">
+                <div class="use-case-text">
+                    <h3>Key Achievements</h3>
+                    <ul class="solution-benefits">
+                        <li>Successfully launched BOPIS service across 1,500 stores in 90 days</li>
+                        <li>Handled 5x record-breaking holiday traffic with zero system downtime</li>
+                        <li>Reduced inventory holding costs by 15% through precision demand forecasting</li>
+                        <li>Consolidated 40+ legacy apps into a single, unified enterprise dashboard</li>
+                        <li>Enabled "Ship-from-Store" capability for all locations, reducing delivery times by 40%</li>
+                        <li>Transformed IT from a cost center to a core business growth driver</li>
+                    </ul>
+                </div>
+                <div class="use-case-text">
+                    <h3>Client Testimonial</h3>
+                    <p
+                        style="font-style: italic; color: var(--color-text-secondary); padding: 2rem; background: rgba(255, 255, 255, 0.02); border-left: 3px solid var(--color-service-software); border-radius: 0.5rem;">
+                        "Triotech didn't just give us a new ERP; they gave us a new business model.
+                        We can now see exactly what's on every shelf, in every store, at every second.
+                        Our omni-channel strategy is finally a reality, and our customers can feel the difference."
+                    </p>
+                    <p style="margin-top: 1rem;">
+                        <strong>— Chief Digital Officer</strong><br>
+                        <span style="color: var(--color-text-tertiary);">Global Fashion & Lifestyle Retailer</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready for Your Digital Transformation?</h2>
+                <p class="cta-description">Let's build a modern software foundation that powers your business growth</p>
+                <a href="../index.html#contact" class="btn btn-primary">
+                    <span>Consult a Software Architect</span>
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo"><span class="logo-text">TRIOTECH</span></div>
+                    <p class="footer-description">Transforming businesses through innovative IT solutions and digital
+                        excellence.</p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="../services/infrastructure.html">IT Infrastructure</a></li>
+                        <li><a href="../services/cloud.html">Cloud Solutions</a></li>
+                        <li><a href="../services/cybersecurity.html">Cybersecurity</a></li>
+                        <li><a href="../services/software-development.html">Software Development</a></li>
+                        <li><a href="../services/ai-automation.html">AI & Automation</a></li>
+                        <li><a href="../services/networking.html">Enterprise Networking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="../solutions/digital-transformation.html">Digital Transformation</a></li>
+                        <li><a href="../solutions/cloud-migration.html">Cloud Migration</a></li>
+                        <li><a href="../solutions/zero-trust.html">Zero Trust Security</a></li>
+                        <li><a href="../solutions/ai-automation.html">AI Automation</a></li>
+                        <li><a href="../solutions/data-analytics.html">Data Analytics</a></li>
+                        <li><a href="../solutions/hybrid-workforce.html">Hybrid Workforce</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="../pages/about.html">About Us</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
+                        <li><a href="../pages/solutions.html">Global Solutions</a></li>
+                        <li><a href="../pages/careers.html">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Triotech IT Solutions. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../main.js"></script>
+</body>
+
+</html>

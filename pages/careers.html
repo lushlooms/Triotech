@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Join Triotech IT Solutions - Build your career with a global leader in enterprise technology and digital transformation.">
+    <title>Careers - Triotech IT Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../pages-styles.css">
+</head>
+
+<body class="page-careers">
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+
+    <nav class="nav" id="mainNav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html" style="text-decoration: none;">
+                    <span class="logo-text">TRIOTECH</span>
+                </a>
+                <span class="logo-pulse"></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="solutions.html" class="nav-link">Solutions</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5" />
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                    </svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <span class="page-label">Careers</span>
+                <h1 class="page-title">Shape the Future of Technology With Us</h1>
+                <p class="page-subtitle">
+                    At Triotech, we're building more than just systems. We're building a community of innovators,
+                    engineers, and visionaries dedicated to solving the world's most complex digital challenges.
+                </p>
+                <div style="margin-top: 2.5rem;">
+                    <a href="#open-positions" class="btn btn-primary">
+                        <span>View Open Positions</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+        </div>
+    </header>
+
+    <section class="benefits-section">
+        <div class="container">
+            <div class="section-header" style="text-align: center;">
+                <span class="section-label">Why Triotech?</span>
+                <h2 class="section-title">Beyond the Standard Package</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">Competitive Growth</h3>
+                    <p class="feature-card-description">
+                        Industry-leading compensation packages paired with clear, merit-based career progression paths.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">Health & Wellness</h3>
+                    <p class="feature-card-description">
+                        Comprehensive medical insurance for you and your family, plus mental health support and gym
+                        memberships.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M3 12a9 9 0 019-9 9 9 0 019 9 9 9 0 01-9 9 9 9 0 01-9-9z" />
+                            <path d="M12 7v5l3 3" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">Hybrid Flexibility</h3>
+                    <p class="feature-card-description">
+                        Work from our state-of-the-art global offices or from the comfort of your home with our flexible
+                        hybrid model.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="open-positions" class="positions-section"
+        style="background: rgba(var(--color-accent-primary-rgb), 0.02);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Join the Team</span>
+                <h2 class="section-title">Current Openings</h2>
+            </div>
+
+            <div class="positions-filters" style="margin-bottom: 3rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+                <div class="technology-tag"
+                    style="background: var(--color-accent-primary); color: white; border-color: var(--color-accent-primary);">
+                    All Departments</div>
+                <div class="technology-tag">Engineering</div>
+                <div class="technology-tag">Cybersecurity</div>
+                <div class="technology-tag">Data Science</div>
+                <div class="technology-tag">Product</div>
+            </div>
+
+            <div class="solutions-grid">
+                <div class="solution-card">
+                    <span class="solution-badge">Engineering</span>
+                    <h3 class="solution-title">Senior Cloud Architect</h3>
+                    <p class="solution-description">Design and implement scalable multi-cloud solutions for our
+                        enterprise clients using AWS, Azure, and GCP.</p>
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: center; margin-top: 1.5rem;">
+                        <span style="color: var(--color-text-secondary); font-size: 0.9rem;">Dubai / Remote</span>
+                        <a href="#" class="solution-link">Apply Now</a>
+                    </div>
+                </div>
+                <div class="solution-card">
+                    <span class="solution-badge">Cybersecurity</span>
+                    <h3 class="solution-title">Security Operations Lead</h3>
+                    <p class="solution-description">Manage our 24/7 Global SOC operations and lead incident response for
+                        critical enterprise infrastructure.</p>
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: center; margin-top: 1.5rem;">
+                        <span style="color: var(--color-text-secondary); font-size: 0.9rem;">London / Hybrid</span>
+                        <a href="#" class="solution-link">Apply Now</a>
+                    </div>
+                </div>
+                <div class="solution-card">
+                    <span class="solution-badge">Data Science</span>
+                    <h3 class="solution-title">AI/ML Research Engineer</h3>
+                    <p class="solution-description">Develop advanced predictive models and automation algorithms for our
+                        industrial IoT platforms.</p>
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: center; margin-top: 1.5rem;">
+                        <span style="color: var(--color-text-secondary); font-size: 0.9rem;">Singapore / Office</span>
+                        <a href="#" class="solution-link">Apply Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo"><span class="logo-text">TRIOTECH</span></div>
+                    <p class="footer-description">Transforming businesses through innovative IT solutions and digital
+                        excellence.</p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="../services/infrastructure.html">IT Infrastructure</a></li>
+                        <li><a href="../services/cloud.html">Cloud Solutions</a></li>
+                        <li><a href="../services/cybersecurity.html">Cybersecurity</a></li>
+                        <li><a href="../services/software-development.html">Software Development</a></li>
+                        <li><a href="../services/ai-automation.html">AI & Automation</a></li>
+                        <li><a href="../services/networking.html">Enterprise Networking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="../solutions/digital-transformation.html">Digital Transformation</a></li>
+                        <li><a href="../solutions/cloud-migration.html">Cloud Migration</a></li>
+                        <li><a href="../solutions/zero-trust.html">Zero Trust Security</a></li>
+                        <li><a href="../solutions/ai-automation.html">AI Automation</a></li>
+                        <li><a href="../solutions/data-analytics.html">Data Analytics</a></li>
+                        <li><a href="../solutions/hybrid-workforce.html">Hybrid Workforce</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
+                        <li><a href="solutions.html">Global Solutions</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Triotech IT Solutions. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI Automation Case Study - Intelligent Automation for Banking & Finance">
+    <title>AI Automation Solution - Triotech IT Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../pages-styles.css">
+</head>
+
+<body class="service-ai">
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+
+    <nav class="nav" id="mainNav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html" style="text-decoration: none;">
+                    <span class="logo-text">TRIOTECH</span>
+                </a>
+                <span class="logo-pulse"></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="../pages/services.html" class="nav-link">Services</a></li>
+                <li><a href="../pages/solutions.html" class="nav-link active">Solutions</a></li>
+                <li><a href="../pages/about.html" class="nav-link">About</a></li>
+                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5" />
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                    </svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="use-case-hero">
+        <div class="service-detail-hero-overlay"></div>
+        <div class="use-case-content">
+            <span class="use-case-industry">Financial Services</span>
+            <h1 class="use-case-title">AI-Powered Intelligent Automation for Operations & Finance</h1>
+            <p class="use-case-subtitle">
+                Automating complex financial workflows for a leading banking institution,
+                reducing processing time by 80% while achieving 99%+ accuracy levels.
+            </p>
+        </div>
+    </section>
+
+    <section class="use-case-section">
+        <div class="container">
+            <div class="use-case-grid">
+                <div class="use-case-text">
+                    <span class="section-label">The Challenge</span>
+                    <h3>Manual, Error-Prone Financial Workflows</h3>
+                    <p>
+                        A major financial institution was processing over 10,000 complex loan applications and
+                        compliance documents manually every month. This lead to significant delays, human errors,
+                        and high operational costs that hindered their ability to compete with agile fintechs.
+                    </p>
+                    <p>Core pain points:</p>
+                    <ul class="solution-benefits">
+                        <li>Inconsistent document verification across branches</li>
+                        <li>High volume of repetitive data entry tasks</li>
+                        <li>Slow turnaround times for customer applications</li>
+                        <li>Operational bottlenecks during peak periods</li>
+                        <li>Rising costs of manual labor for compliance checks</li>
+                    </ul>
+                </div>
+                <div class="use-case-visual">
+                    <div
+                        style="background: var(--color-bg-card); padding: 3rem; border: 1px solid var(--color-border); border-radius: var(--radius-md);">
+                        <h4 style="margin-bottom: 2rem;">Operational Efficiency (Before)</h4>
+                        <div style="display: flex; flex-direction: column; gap: 2rem;">
+                            <div style="text-align: center;">
+                                <div
+                                    style="font-family: var(--font-display); font-size: 3rem; font-weight: 800; color: var(--color-error);">
+                                    72 Hours</div>
+                                <div style="color: var(--color-text-secondary);">Avg. Application Review</div>
+                            </div>
+                            <div style="text-align: center;">
+                                <div
+                                    style="font-family: var(--font-display); font-size: 3rem; font-weight: 800; color: var(--color-error);">
+                                    12.5%</div>
+                                <div style="color: var(--color-text-secondary);">Average Error Rate</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="use-case-section" style="background: var(--color-bg-tertiary);">
+        <div class="container">
+            <div class="use-case-grid">
+                <div class="use-case-visual">
+                    <div
+                        style="position: relative; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--color-accent-primary); box-shadow: var(--shadow-2xl);">
+                        <img src="../assets/images/finance_ai.png" alt="AI Automation Framework"
+                            style="width: 100%; display: block;">
+                        <div
+                            style="position: absolute; bottom: 0; left: 0; width: 100%; padding: 2rem; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); color: white;">
+                            <h4 style="margin: 0; font-size: 1.25rem;">Intelligent Automation Framework</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="use-case-text">
+                    <span class="section-label">Our Solution</span>
+                    <h3>Intelligent Process Automation (IPA)</h3>
+                    <p>
+                        We designed a custom Intelligent Process Automation (IPA) platform that combined the rules-based
+                        strengths of RPA with the cognitive capabilities of AI and Machine Learning.
+                    </p>
+                    <p>Key Solution Features:</p>
+                    <ul class="solution-benefits">
+                        <li>Automated extraction of data from 50+ document types</li>
+                        <li>Integration with global financial data providers via APIs</li>
+                        <li>Custom NLP models for sentiment analysis on legal contracts</li>
+                        <li>Deployment of 24/7 autonomous digital workers</li>
+                        <li>Real-time compliance auditing & monitoring</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="use-case-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Technologies Used</span>
+                <h2 class="section-title">The Intelligent Stack</h2>
+            </div>
+            <div class="technologies-list" style="justify-content: center;">
+                <div class="technology-tag">Python & PyTorch</div>
+                <div class="technology-tag">Azure Cognitive Services</div>
+                <div class="technology-tag">UiPath Orchestrator</div>
+                <div class="technology-tag">Power Automate</div>
+                <div class="technology-tag">MuleSoft APIs</div>
+                <div class="technology-tag">Custom LLM Architectures</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="use-case-section"
+        style="background: linear-gradient(180deg, rgba(16, 185, 129, 0.05) 0%, transparent 100%);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Business Impact</span>
+                <h2 class="section-title">Measured Outcomes</h2>
+                <p class="section-subtitle">Transforming financial operations with quantifiable intelligence</p>
+            </div>
+            <div class="impact-metrics">
+                <div class="impact-metric">
+                    <div class="impact-metric-value">80%</div>
+                    <div class="impact-metric-label">Reduction in Processing Time</div>
+                </div>
+                <div class="impact-metric">
+                    <div class="impact-metric-value">99%</div>
+                    <div class="impact-metric-label">Data Extraction Accuracy</div>
+                </div>
+                <div class="impact-metric">
+                    <div class="impact-metric-value">$5M+</div>
+                    <div class="impact-metric-label">Annual Operational Savings</div>
+                </div>
+                <div class="impact-metric">
+                    <div class="impact-metric-value">6x</div>
+                    <div class="impact-metric-label">Increase in App Throughput</div>
+                </div>
+            </div>
+
+            <div class="use-case-grid" style="margin-top: 4rem;">
+                <div class="use-case-text">
+                    <h3>Operational Excellence</h3>
+                    <p>By shifting manual workers to higher-value roles, the institution didn't just save costs—they
+                        improved employee morale and customer satisfaction. Turnaround times for loans dropped from
+                        days to minutes, allowing them to capture a significantly higher market share in the digital
+                        lending space.</p>
+                </div>
+                <div class="use-case-text">
+                    <div
+                        style="padding: 2.5rem; background: var(--color-bg-secondary); border: 1px solid var(--color-border); border-left: 4px solid var(--color-accent-primary); border-radius: 0.5rem;">
+                        <p style="font-style: italic; color: var(--color-text-secondary); margin-bottom: 1.5rem;">
+                            "The Intelligent Automation platform has redefined our operational model. We are now
+                            processing more volume than ever before, with better accuracy and significantly lower
+                            costs."
+                        </p>
+                        <p><strong>— Head of Operations</strong><br>
+                            <small style="color: var(--color-text-tertiary);">Leading International Bank</small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Automate?</h2>
+                <p class="cta-description">Let's explore how AI-powered automation can drive efficiency in your
+                    financial processes.</p>
+                <a href="../index.html#contact" class="btn btn-primary">
+                    <span>Talk to an Automation Expert</span>
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo"><span class="logo-text">TRIOTECH</span></div>
+                    <p class="footer-description">Transforming businesses through innovative IT solutions and digital
+                        excellence.</p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="../services/infrastructure.html">IT Infrastructure</a></li>
+                        <li><a href="../services/cloud.html">Cloud Solutions</a></li>
+                        <li><a href="../services/cybersecurity.html">Cybersecurity</a></li>
+                        <li><a href="../services/software-development.html">Software Development</a></li>
+                        <li><a href="../services/ai-automation.html">AI & Automation</a></li>
+                        <li><a href="../services/networking.html">Enterprise Networking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="digital-transformation.html">Digital Transformation</a></li>
+                        <li><a href="cloud-migration.html">Cloud Migration</a></li>
+                        <li><a href="zero-trust.html">Zero Trust Security</a></li>
+                        <li><a href="ai-automation.html">AI Automation</a></li>
+                        <li><a href="data-analytics.html">Data Analytics</a></li>
+                        <li><a href="hybrid-workforce.html">Hybrid Workforce</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="../pages/about.html">About Us</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
+                        <li><a href="../pages/solutions.html">Global Solutions</a></li>
+                        <li><a href="../pages/careers.html">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Triotech IT Solutions. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../main.js"></script>
+</body>
+
+</html>

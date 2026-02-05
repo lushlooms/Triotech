@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Digital Transformation Case Study - ERP Modernization for Manufacturing">
+    <title>Digital Transformation - Triotech IT Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../pages-styles.css">
+</head>
+
+<body class="service-software">
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+
+    <nav class="nav" id="mainNav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html" style="text-decoration: none;">
+                    <span class="logo-text">TRIOTECH</span>
+                </a>
+                <span class="logo-pulse"></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="../pages/services.html" class="nav-link">Services</a></li>
+                <li><a href="../pages/solutions.html" class="nav-link active">Solutions</a></li>
+                <li><a href="../pages/about.html" class="nav-link">About</a></li>
+                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5" />
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                    </svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="use-case-hero">
+        <div class="service-detail-hero-overlay"></div>
+        <div class="use-case-content">
+            <span class="use-case-industry">Manufacturing</span>
+            <h1 class="use-case-title">Enterprise ERP Modernization & Digital Transformation</h1>
+            <p class="use-case-subtitle">
+                How we transformed a legacy manufacturing operation using a modern cloud-native digital platform,
+                increasing process efficiency by 5x and enabling real-time global visibility.
+            </p>
+        </div>
+    </section>
+
+    <section class="use-case-section">
+        <div class="container">
+            <div class="use-case-grid">
+                <div class="use-case-text">
+                    <span class="section-label">The Challenge</span>
+                    <h3>Legacy Systems Limiting Global Growth</h3>
+                    <p>
+                        A global manufacturing leader with 15 production facilities across 3 continents was struggling
+                        with a
+                        20-year-old on-premise ERP system. The legacy architecture was siloed, slow, and lacked the
+                        scalability required for their modern expansion goals.
+                    </p>
+                    <p>Key pain points included:</p>
+                    <ul class="solution-benefits">
+                        <li>Fragmented data across multiple locations</li>
+                        <li>High maintenance costs for legacy hardware</li>
+                        <li>Inability to integrate with modern IoT sensors</li>
+                        <li>Slow reporting cycles (7+ days for month-end)</li>
+                        <li>Poor user experience leading to low adoption</li>
+                    </ul>
+                </div>
+                <div class="use-case-visual">
+                    <div class="impact-metric"
+                        style="background: var(--color-bg-card); border: 1px solid var(--color-border); padding: 3rem;">
+                        <h4 style="margin-bottom: 2rem; color: var(--color-text-primary);">Pre-Transformation
+                            Bottlenecks</h4>
+                        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                            <div>
+                                <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                                    <span>Manual Data Entry</span>
+                                    <span style="color: var(--color-error);">75%</span>
+                                </div>
+                                <div style="height: 6px; background: rgba(0,0,0,0.1); border-radius: 3px;">
+                                    <div style="width: 75%; height: 100%; background: var(--color-error);"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                                    <span>System Latency</span>
+                                    <span style="color: var(--color-error);">Very High</span>
+                                </div>
+                                <div style="height: 6px; background: rgba(0,0,0,0.1); border-radius: 3px;">
+                                    <div style="width: 90%; height: 100%; background: var(--color-error);"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="use-case-section" style="background: var(--color-bg-tertiary);">
+        <div class="container">
+            <div class="use-case-grid">
+                <div class="use-case-visual">
+                    <div
+                        style="padding: 3rem; background: var(--color-bg-secondary); border: 1px solid var(--color-border); border-radius: var(--radius-md);">
+                        <h4 style="margin-bottom: 2rem;">Digital Platform Architecture</h4>
+                        <ul class="solution-benefits">
+                            <li><strong>Cloud-Native Core:</strong> Scalable microservices architecture</li>
+                            <li><strong>API Integration Layer:</strong> Seamless connection to SAP & Legacy tools</li>
+                            <li><strong>Real-time Dashboard:</strong> Global visibility across all facilities</li>
+                            <li><strong>Mobile-First UX:</strong> Empowering shop-floor workers</li>
+                            <li><strong>Predictive Analytics:</strong> AI-driven supply chain forecasting</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="use-case-text">
+                    <span class="section-label">Our Solution</span>
+                    <h3>Integrated Transformation Strategy</h3>
+                    <p>
+                        We implemented a phased digital transformation approach that replaced the legacy core with a
+                        modern, integrated cloud platform. This wasn't just a tech swap; it was a complete
+                        re-engineering of their operational workflows.
+                    </p>
+                    <p>Key implementation pillars:</p>
+                    <ul class="solution-benefits">
+                        <li>Cloud migration of core production databases</li>
+                        <li>Development of a custom middleware for IoT integration</li>
+                        <li>Design and rollout of a unified digital workplace</li>
+                        <li>Automated financial reporting engine</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="use-case-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Technologies Used</span>
+                <h2 class="section-title">Transformation Tech Stack</h2>
+            </div>
+            <div class="technologies-list" style="justify-content: center;">
+                <div class="technology-tag">Azure Cloud Services</div>
+                <div class="technology-tag">React & Node.js</div>
+                <div class="technology-tag">Kubernetes</div>
+                <div class="technology-tag">Power BI</div>
+                <div class="technology-tag">MQTT for IoT</div>
+                <div class="technology-tag">SAP Integration Suite</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="use-case-section"
+        style="background: linear-gradient(180deg, rgba(31, 79, 216, 0.05) 0%, transparent 100%);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Business Impact</span>
+                <h2 class="section-title">Transformation Results</h2>
+                <p class="section-subtitle">Real-world impact on manufacturing operations and business growth</p>
+            </div>
+            <div class="impact-metrics">
+                <div class="impact-metric">
+                    <div class="impact-metric-value">5x</div>
+                    <div class="impact-metric-label">Faster Process Completion</div>
+                </div>
+                <div class="impact-metric">
+                    <div class="impact-metric-value">40%</div>
+                    <div class="impact-metric-label">Reduction in OpEx</div>
+                </div>
+                <div class="impact-metric">
+                    <div class="impact-metric-value">Real-time</div>
+                    <div class="impact-metric-label">Global Inventory Visibility</div>
+                </div>
+                <div class="impact-metric">
+                    <div class="impact-metric-value">100%</div>
+                    <div class="impact-metric-label">IoT Data Accuracy</div>
+                </div>
+            </div>
+
+            <div class="use-case-grid" style="margin-top: 4rem;">
+                <div class="use-case-text">
+                    <h3>Success Outcomes</h3>
+                    <p>The transformation allowed the client to move from a reactive posture to a proactive,
+                        data-driven operation. They reduced month-end reporting from 7 days to 2 hours,
+                        and gained ability to track every single production unit in real-time across the globe.</p>
+                </div>
+                <div class="use-case-text">
+                    <div
+                        style="padding: 2.5rem; background: var(--color-bg-secondary); border: 1px solid var(--color-border); border-left: 4px solid var(--color-accent-primary); border-radius: 0.5rem;">
+                        <p style="font-style: italic; color: var(--color-text-secondary); margin-bottom: 1.5rem;">
+                            "Triotech didn't just give us new software; they gave us a new way to run our business.
+                            The visibility we have now is something we thought was years away."
+                        </p>
+                        <p><strong>— Director of Digital Operations</strong><br>
+                            <small style="color: var(--color-text-tertiary);">Global Manufacturing Enterprise</small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Start Your Transformation Today</h2>
+                <p class="cta-description">Let's discuss how we can modernize your enterprise operations with a custom
+                    digital platform.</p>
+                <a href="../index.html#contact" class="btn btn-primary">
+                    <span>Talk to a Specialist</span>
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo"><span class="logo-text">TRIOTECH</span></div>
+                    <p class="footer-description">Transforming businesses through innovative IT solutions and digital
+                        excellence.</p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="../services/infrastructure.html">IT Infrastructure</a></li>
+                        <li><a href="../services/cloud.html">Cloud Solutions</a></li>
+                        <li><a href="../services/cybersecurity.html">Cybersecurity</a></li>
+                        <li><a href="../services/software-development.html">Software Development</a></li>
+                        <li><a href="../services/ai-automation.html">AI & Automation</a></li>
+                        <li><a href="../services/networking.html">Enterprise Networking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="digital-transformation.html">Digital Transformation</a></li>
+                        <li><a href="cloud-migration.html">Cloud Migration</a></li>
+                        <li><a href="zero-trust.html">Zero Trust Security</a></li>
+                        <li><a href="ai-automation.html">AI Automation</a></li>
+                        <li><a href="data-analytics.html">Data Analytics</a></li>
+                        <li><a href="hybrid-workforce.html">Hybrid Workforce</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="../pages/about.html">About Us</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
+                        <li><a href="../pages/solutions.html">Global Solutions</a></li>
+                        <li><a href="../pages/careers.html">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Triotech IT Solutions. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../main.js"></script>
+</body>
+
+</html>
